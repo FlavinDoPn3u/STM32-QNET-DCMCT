@@ -1,6 +1,6 @@
 # STM32-QNET-DCMCT
 
-Repositório complementar ao Trabalho de Conclusão de Curso intitulado **Projeto e implementação de um sistema embarcado para acionamento e controle de sistemas dinâmicos didáticos**, desenvolvido no curso de Engenharia de Controle e Automação da Universidade Federal de Itajubá (UNIFEI), campus de Itabira.
+Repositório complementar ao Trabalho de Conclusão de Curso desenvolvido no curso de Engenharia de Controle e Automação da Universidade Federal de Itajubá (UNIFEI), campus de Itabira.
 
 ## Objetivo
 
